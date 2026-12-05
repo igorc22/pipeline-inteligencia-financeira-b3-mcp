@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-inteligencia-financeira-b3-mcp"
+version = "0.1.0"
+description = "Pipeline de Inteligência Financeira (B3): sistema multi-agente com LangGraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk[http-server]==1.3.0",
+    "langchain>=1.2.18",
+    "langchain-openai>=1.8.0",
+    "langgraph>=1.1.10",
+    "mcp>=1.30,<2",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "deepeval==4.3.3",
+    "pytest>=8.0",
+    "pytest-socket>=0.8.1",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.setuptools.packages.find]
+include = ["fluxo_financeiro*", "servidor_a2a*"]
+
+[tool.pytest.ini_options]
+addopts = "--disable-socket -m 'not eval' -p no:deepeval"
+markers = [
+    "tenta_rede_de_proposito: o teste abre socket de propósito; o conftest não o reprova por isso",
+    "eval: usa LLM-juiz e rede; custa dinheiro e a nota varia entre execuções",
+]
+# Avisos de depreciação de dentro do LangGraph e do LangSmith, que o projeto não controla
+filterwarnings = [
+    "ignore:The default value of `allowed_objects`",
+    "ignore:langsmith.wrappers._openai_agents is deprecated",
+]
