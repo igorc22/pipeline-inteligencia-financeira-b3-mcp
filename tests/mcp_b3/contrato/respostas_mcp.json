@@ -1,0 +1,366 @@
+{
+ "get_stock_quote": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"ticker\": \"VALE3\",\n  \"nome_empresa\": \"VALE ON\",\n  \"preco_atual\": 62.5,\n  \"variacao_dia_pct\": 1.2,\n  \"minima_52s\": 48.0,\n  \"maxima_52s\": 71.0,\n  \"volume_dia\": null,\n  \"fonte\": \"Brapi\",\n  \"atualizado_em\": \"2026-11-17T18:58:04.780553Z\"\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "ticker": "VALE3",
+   "nome_empresa": "VALE ON",
+   "preco_atual": 62.5,
+   "variacao_dia_pct": 1.2,
+   "minima_52s": 48.0,
+   "maxima_52s": 71.0,
+   "volume_dia": null,
+   "fonte": "Brapi",
+   "atualizado_em": "2026-11-17T18:58:04.780553Z"
+  },
+  "isError": false
+ },
+ "get_company_profile": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"dados\": {\n    \"ticker\": \"VALE3\",\n    \"nome\": \"Vale S.A.\",\n    \"setor\": \"Materiais Básicos\",\n    \"subsetor\": \"Mineração\",\n    \"valor_mercado\": 300000000000.0,\n    \"sumario\": \"Mineradora.\",\n    \"pares\": {\n      \"setor\": \"Non-Energy Minerals\",\n      \"posicao\": 1,\n      \"total\": 10,\n      \"pares\": [\n        {\n          \"ticker\": \"VALE3\",\n          \"nome\": \"Vale\",\n          \"valor_mercado\": 300000000000.0\n        }\n      ]\n    },\n    \"fonte\": \"Brapi\"\n  },\n  \"avisos\": []\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "dados": {
+    "ticker": "VALE3",
+    "nome": "Vale S.A.",
+    "setor": "Materiais Básicos",
+    "subsetor": "Mineração",
+    "valor_mercado": 300000000000.0,
+    "sumario": "Mineradora.",
+    "pares": {
+     "setor": "Non-Energy Minerals",
+     "posicao": 1,
+     "total": 10,
+     "pares": [
+      {
+       "ticker": "VALE3",
+       "nome": "Vale",
+       "valor_mercado": 300000000000.0
+      }
+     ]
+    },
+    "fonte": "Brapi"
+   },
+   "avisos": []
+  },
+  "isError": false
+ },
+ "get_fundamental_data": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"ticker\": \"VALE3\",\n  \"preco_sobre_lucro\": 8.5,\n  \"preco_sobre_vp\": null,\n  \"dividend_yield_pct\": 6.1,\n  \"roe_pct\": 18.0,\n  \"lucro_por_acao\": 7.35,\n  \"ev_ebitda\": null,\n  \"margem_liquida_pct\": null,\n  \"divida_liquida_ebitda\": null,\n  \"fonte\": \"yfinance\"\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "ticker": "VALE3",
+   "preco_sobre_lucro": 8.5,
+   "preco_sobre_vp": null,
+   "dividend_yield_pct": 6.1,
+   "roe_pct": 18.0,
+   "lucro_por_acao": 7.35,
+   "ev_ebitda": null,
+   "margem_liquida_pct": null,
+   "divida_liquida_ebitda": null,
+   "fonte": "yfinance"
+  },
+  "isError": false
+ },
+ "get_historical_prices": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"data\": \"2026-11-10\",\n  \"fechamento\": 70.0\n}",
+    "annotations": null,
+    "_meta": null
+   },
+   {
+    "type": "text",
+    "text": "{\n  \"data\": \"2026-11-11\",\n  \"fechamento\": 71.0\n}",
+    "annotations": null,
+    "_meta": null
+   },
+   {
+    "type": "text",
+    "text": "{\n  \"data\": \"2026-11-12\",\n  \"fechamento\": 72.0\n}",
+    "annotations": null,
+    "_meta": null
+   },
+   {
+    "type": "text",
+    "text": "{\n  \"data\": \"2026-11-13\",\n  \"fechamento\": 73.0\n}",
+    "annotations": null,
+    "_meta": null
+   },
+   {
+    "type": "text",
+    "text": "{\n  \"data\": \"2026-11-14\",\n  \"fechamento\": 74.0\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "result": [
+    {
+     "data": "2026-11-10",
+     "fechamento": 70.0
+    },
+    {
+     "data": "2026-11-11",
+     "fechamento": 71.0
+    },
+    {
+     "data": "2026-11-12",
+     "fechamento": 72.0
+    },
+    {
+     "data": "2026-11-13",
+     "fechamento": 73.0
+    },
+    {
+     "data": "2026-11-14",
+     "fechamento": 74.0
+    }
+   ]
+  },
+  "isError": false
+ },
+ "get_quarterly_history": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"ticker\": \"VALE3\",\n  \"moeda\": \"USD\",\n  \"trimestres\": [\n    {\n      \"data_fim\": \"2026-09-30\",\n      \"lucro_liquido\": 1000000000.0,\n      \"lucro_bruto\": 3000000000.0,\n      \"receita\": 10000000000.0\n    }\n  ],\n  \"fonte\": \"YFinance\"\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "ticker": "VALE3",
+   "moeda": "USD",
+   "trimestres": [
+    {
+     "data_fim": "2026-09-30",
+     "lucro_liquido": 1000000000.0,
+     "lucro_bruto": 3000000000.0,
+     "receita": 10000000000.0
+    }
+   ],
+   "fonte": "YFinance"
+  },
+  "isError": false
+ },
+ "get_piotroski_score": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"ticker\": \"VALE3\",\n  \"pontuacao\": 6,\n  \"criterios_avaliados\": 9,\n  \"interpretacao\": \"Bom\",\n  \"criterios\": [\n    {\n      \"nome\": \"Lucro (net_income)\",\n      \"passou\": true,\n      \"detalhe\": \"ok\"\n    }\n  ]\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "ticker": "VALE3",
+   "pontuacao": 6,
+   "criterios_avaliados": 9,
+   "interpretacao": "Bom",
+   "criterios": [
+    {
+     "nome": "Lucro (net_income)",
+     "passou": true,
+     "detalhe": "ok"
+    }
+   ]
+  },
+  "isError": false
+ },
+ "detect_stock_anomalies": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"ticker\": \"VALE3\",\n  \"possui_anomalia\": true,\n  \"descricao\": \"x\",\n  \"severidade\": \"media\",\n  \"sinais\": [\n    \"queda_lucro\"\n  ],\n  \"detalhes\": [\n    {\n      \"tipo\": \"queda_lucro\",\n      \"descricao\": \"Lucro caiu 40%\"\n    }\n  ],\n  \"metricas_avaliadas\": [],\n  \"avisos\": [\n    {\n      \"fonte\": \"Banco Central (SGS)\",\n      \"causa\": \"timeout\",\n      \"retryable\": true,\n      \"detalhe\": \"IPCA_12M\"\n    }\n  ]\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "ticker": "VALE3",
+   "possui_anomalia": true,
+   "descricao": "x",
+   "severidade": "media",
+   "sinais": [
+    "queda_lucro"
+   ],
+   "detalhes": [
+    {
+     "tipo": "queda_lucro",
+     "descricao": "Lucro caiu 40%"
+    }
+   ],
+   "metricas_avaliadas": [],
+   "avisos": [
+    {
+     "fonte": "Banco Central (SGS)",
+     "causa": "timeout",
+     "retryable": true,
+     "detalhe": "IPCA_12M"
+    }
+   ]
+  },
+  "isError": false
+ },
+ "get_economic_indicators": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"dados\": [\n    {\n      \"nome\": \"Selic\",\n      \"codigo_bcb\": 432,\n      \"valor\": 14.75,\n      \"unidade\": \"% a.a.\",\n      \"data_referencia\": \"16/11/2026\"\n    }\n  ],\n  \"avisos\": [\n    {\n      \"fonte\": \"Banco Central (SGS)\",\n      \"causa\": \"timeout\",\n      \"retryable\": true,\n      \"detalhe\": \"IPCA_12M\"\n    }\n  ]\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "dados": [
+    {
+     "nome": "Selic",
+     "codigo_bcb": 432,
+     "valor": 14.75,
+     "unidade": "% a.a.",
+     "data_referencia": "16/11/2026"
+    }
+   ],
+   "avisos": [
+    {
+     "fonte": "Banco Central (SGS)",
+     "causa": "timeout",
+     "retryable": true,
+     "detalhe": "IPCA_12M"
+    }
+   ]
+  },
+  "isError": false
+ },
+ "search_financial_news": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"dados\": [\n    {\n      \"titulo\": \"Vale paga dividendos\",\n      \"resumo\": \"r\",\n      \"url\": \"u\",\n      \"fonte\": \"Valor\",\n      \"publicado_em\": \"2026-11-16\"\n    }\n  ],\n  \"avisos\": []\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "dados": [
+    {
+     "titulo": "Vale paga dividendos",
+     "resumo": "r",
+     "url": "u",
+     "fonte": "Valor",
+     "publicado_em": "2026-11-16"
+    }
+   ],
+   "avisos": []
+  },
+  "isError": false
+ },
+ "get_risk_metrics": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"dados\": {\n    \"ticker\": \"VALE3\",\n    \"janela_pregoes\": 240,\n    \"benchmark\": \"^BVSP\",\n    \"selic_aa_pct\": 14.75,\n    \"sharpe\": 0.8,\n    \"sortino\": null,\n    \"max_drawdown_pct\": null,\n    \"var_95_diario_pct\": null,\n    \"beta\": 0.9,\n    \"alpha_anual_pct\": null,\n    \"fonte\": \"yfinance\"\n  },\n  \"avisos\": []\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "dados": {
+    "ticker": "VALE3",
+    "janela_pregoes": 240,
+    "benchmark": "^BVSP",
+    "selic_aa_pct": 14.75,
+    "sharpe": 0.8,
+    "sortino": null,
+    "max_drawdown_pct": null,
+    "var_95_diario_pct": null,
+    "beta": 0.9,
+    "alpha_anual_pct": null,
+    "fonte": "yfinance"
+   },
+   "avisos": []
+  },
+  "isError": false
+ },
+ "search_web": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "{\n  \"dados\": {\n    \"resposta\": \"Provisão única.\",\n    \"resultados\": [\n      {\n        \"titulo\": \"t\",\n        \"trecho\": \"tr\",\n        \"dominio\": \"valor.globo.com\",\n        \"url\": \"https://valor.globo.com/x\"\n      }\n    ]\n  },\n  \"avisos\": []\n}",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": {
+   "dados": {
+    "resposta": "Provisão única.",
+    "resultados": [
+     {
+      "titulo": "t",
+      "trecho": "tr",
+      "dominio": "valor.globo.com",
+      "url": "https://valor.globo.com/x"
+     }
+    ]
+   },
+   "avisos": []
+  },
+  "isError": false
+ },
+ "erro_ticker": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "Error executing tool get_company_profile: Ticker 'WEGE4' não encontrado. Você quis dizer WEGE3?",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": null,
+  "isError": true
+ },
+ "erro_fonte": {
+  "_meta": null,
+  "content": [
+   {
+    "type": "text",
+    "text": "Error executing tool get_economic_indicators: A fonte 'Banco Central (SGS)' está indisponível (timeout). Vale tentar de novo.",
+    "annotations": null,
+    "_meta": null
+   }
+  ],
+  "structuredContent": null,
+  "isError": true
+ }
+}
