@@ -1,0 +1,141 @@
+{
+  "versao": 1,
+  "ticker": "WEGE3",
+  "gerado_em": "2026-11-09T00:06:14",
+  "modelo": "gemini-3.5-flash-lite",
+  "messages": [
+    {
+      "type": "human",
+      "data": {
+        "content": "Analise a ação WEGE3",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": null,
+        "id": "6cb709d4-6f92-452a-97b4-54eea7261161"
+      }
+    },
+    {
+      "type": "human",
+      "data": {
+        "content": "Colete os dados financeiros, histórico, métricas e sinais de anomalia para a ação WEGE3.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": "Supervisor",
+        "id": "33d44002-7ab3-4acf-9d1a-b42c16fdc807"
+      }
+    },
+    {
+      "type": "human",
+      "data": {
+        "content": "Dados para WEGE3.SA:\nEmpresa: WEG SA\nPreço Atual: R$ 48.19 (no dia: -0.23%)\nFaixa de 52 semanas: R$ 41.15 a R$ 54.53\nValor de mercado: R$ 210.0 bi\nLPA: R$ 1.49\nP/L:  32.3x\nROE:  29.9%\nDY:   3.22%\nSetor: Bens Industriais | Subsetor: Máquinas e Equipamentos\nMaiores do setor na Brapi (Producer Manufacturing, por valor de mercado): WEGE3 é a 1ª de 27.\n  1. WEGE3 WEG S.A.: R$ 210.0 bi\n  2. FRAS3 FRASLE MOBILITY S.A.: R$ 5.9 bi\n  3. SHUL4 SCHULZ S.A.: R$ 5.4 bi\n  4. DXCO3 DEXCO S.A.: R$ 4.3 bi\n  5. POMO4 MARCOPOLO S.A.: R$ 4.3 bi\nSumario de Negócio:\nA WEG S.A. é uma companhia brasileira de equipamentos eletroeletrônicos fundada em 1961, com sede em Jaraguá do Sul (SC), e listada na B3 sob o ticker WEGE3. A empresa atua no segmento de bens de capital industriais e desenvolve, fabrica e comercializa motores elétricos, geradores, transformadores, sistemas de automação, produtos para eletrificação e tintas industriais.\n\nA estrutura operacional da companhia é organizada em quatro frentes principais: Equipamentos Eletroeletrônicos Industriais; Geração, Transmissão e Distribuição de Energia (GTD); Motores Comerciais e Appliance; e Tintas e Vernizes. No portfólio, a WEG combina hardware, serviços técnicos e integração de sistemas para aplicações em indústria, infraestrutura, energia renovável, saneamento, mineração, óleo e gás, papel e celulose, entre outros.\n\nNo posicionamento competitivo, a WEG é uma das maiores fabricantes globais de motores elétricos e tem presença relevante em soluções de eficiência energética, automação industrial e equipamentos para transição energética. A companhia combina crescimento orgânico com aquisições, mantendo receita diversificada por geografias e por linhas de produto.\n\nA empresa possui base industrial internacional e operação comercial ampla, com fábricas em múltiplos países e vendas para mais de 100 mercados. Em 2024, reportou receita líquida de aproximadamente R$ 38 bilhões, com participação majoritária de receitas externas, refletindo sua inserção global em cadeias industriais e de infraestrutura elétrica.\n\nHistórico Recente (Últimos 5 dias de fechamento):\nDate\n2026-10-30 00:00:00-03:00    48.360001\n2026-11-03 00:00:00-03:00    49.169998\n2026-11-04 00:00:00-03:00    50.049999\n2026-11-05 00:00:00-03:00    48.299999\n2026-11-06 00:00:00-03:00    48.189999\nFonte: cotação e perfil da Brapi; P/L, ROE, DY e histórico do yfinance.\n\nMétricas de Risco para WEGE3.SA (último 1 ano):\nReferência: Selic 13.75% a.a. (BCB), benchmark IBOV\n\nSharpe Ratio:      0.18 (Fraco)\nSortino Ratio:     0.28\nMax Drawdown:      -22.5%\nVaR 95% (diário):  -3.14%\nBeta (vs IBOV):    0.29 (defensivo)\nAlpha (anual):     6.6% (acima do esperado pelo CAPM)\n\nPiotroski F-Score para WEGE3.SA: 5/9 — Bom (4-6) - Empresa competente, algumas fraquezas\n\nCritérios:\n  [OK] Net Income positivo (R$ 6.38B)\n  [OK] Operating Cash Flow positivo (R$ 6.45B)\n  [OK] Net Income cresceu (R$ 6.38B vs R$ 6.04B)\n  [OK] OCF > Net Income — lucro com qualidade de caixa\n  [OK] Total Assets cresceu (+2.8%)\n  [NAO] Divida corrente aumentou (+12.5%)\n  [NAO] Current Ratio piorou (1.55 vs 1.76)\n  [NAO] Diluicao detectada (+0.0% novas acoes)\n  [NAO] Gross Margin caiu (33.5% vs 33.7%)\n\nINDICADORES ECONÔMICOS (Banco Central, buscados em código):\n- SELIC (meta): 13.75% a.a. (BCB, 09/12/2026)\n- IPCA acumulado em 12 meses: 4.58% (BCB, 01/09/2026)",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": "YFinance",
+        "id": "f43d56d4-d029-4fe2-ad29-955dbb9d5c84"
+      }
+    },
+    {
+      "type": "human",
+      "data": {
+        "content": "Busque notícias recentes sobre a empresa no histórico. Use os dados financeiros do YFinance como contexto para identificar o ticker e o nome da empresa.\nBusque informações sobre o setor de atuação da empresa (WEGE3), usando o setor e subsetor (ou a indústria) informados nos dados do YFinance, e o posicionamento dela nesse setor. Foque em tendências, concorrentes principais e fatores macroeconômicos relevantes. Se os dados trazem os maiores do setor, compare a empresa com eles.\nResponda com as duas seções, nesta ordem e com estes títulos: '## Notícias da empresa' e '## Contexto do setor'.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": "Supervisor",
+        "id": "1198d3c0-3085-49f7-a70c-da63ea7feefb"
+      }
+    },
+    {
+      "type": "human",
+      "data": {
+        "content": "## Notícias da empresa\nA WEG (WEGE3) encerrou o último pregão negociada a R$ 48,19, acumulando leve variação negativa recente e operando dentro da faixa de 52 semanas compreendida entre R$ 41,15 e R$ 54,53. O desempenho ocorre em meio à repercussão do balanço do terceiro trimestre de 2026, período em que a companhia registrou lucro líquido de R$ 1,67 bilhão — alta de 0,9% na base anual, mas levemente abaixo do consenso do mercado. O resultado misto foi reflexo de pressões marginais decorrentes de custos de matérias-primas e volatilidade cambial.\n\nApesar dos desafios de curto prazo, a empresa prosseguiu com investimentos estratégicos na expansão internacional, como a aquisição de um terreno de 400 mil metros quadrados em Tamil Nadu, na Índia, por cerca de R$ 44 milhões. Essa iniciativa visa ampliar a capacidade produtiva fora do Brasil e sustentar o crescimento global da companhia, reforçado pelo momento positivo da demanda externa nos mercados norte-americano e europeu em infraestrutura elétrica. A sólida geração de caixa, evidenciada pelo Piotroski F-Score de 5/9 e pelo fluxo operacional superior ao lucro líquido, motivou revisões favoráveis de casas de análise, como a XP Investimentos, que elevou a recomendação do papel para compra com preço-alvo de R$ 60.\n\n## Contexto do setor\nO setor de bens industriais e de máquinas e equipamentos tem enfrentado um cenário macroeconômico desafiador, marcado por juros elevados (com a taxa Selic em 13,75% a.a.) e retrações na produção industrial de bens de capital. Dados da Abimaq indicam um ambiente de cautela na atividade produtiva do país, pressionado pelo encarecimento do crédito e por maiores barreiras de competitividade diante da importação de equipamentos e da volatilidade de insumos industriais, fatores que reduzem a atratividade de investimentos de médio prazo no mercado interno.\n\nDentro deste panorama, a WEG destaca-se de forma isolada na liderança do setor de bens industriais na B3, ocupando a 1ª colocação entre as produtoras listadas em termos de valor de mercado (aproximadamente R$ 210 bilhões, ante concorrentes de menor porte como Frasle, Schulz, Dexco e Marcopolo). O posicionamento defensivo da companhia (com Beta de 0,29) e sua ampla diversificação geográfica blindam parcialmente o negócio dos gargalos da economia doméstica, permitindo que a empresa navegue melhor pelo ciclo restritivo atual graças à exposição expressiva a mercados externos e à transição energética global.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": "Analyzer",
+        "id": "e4ca708c-4180-4137-aa90-6fc770c99717"
+      }
+    },
+    {
+      "type": "human",
+      "data": {
+        "content": "# Relatório: WEGE3\n\n## Resumo\nA WEG (WEGE3) negocia a R$ 48,19 com P/L de 32,3x e ROE de 29,9%, sustentada por uma sólida geração de caixa e investimentos na expansão internacional. No entanto, o lucro líquido do terceiro trimestre de 2026 registrou alta de 0,9% na base anual, vindo levemente abaixo do consenso devido a pressões de custos e volatilidade cambial em um cenário de juros elevados.\n\n## Indicadores\n- Preço Atual: R$ 48.19\n- Faixa de 52 semanas: R$ 41.15 a R$ 54.53\n- Valor de mercado: R$ 210.0 bi\n- LPA: R$ 1.49\n- P/L: 32.3x\n- ROE: 29.9%\n- DY: 3.22%\n- Sharpe Ratio: 0.18\n- Sortino Ratio: 0.28\n- Max Drawdown: -22.5%\n- VaR 95% (diário): -3.14%\n- Beta (vs IBOV): 0.29\n- Alpha (anual): 6.6%\n- Piotroski F-Score: 5/9\n- SELIC: 13.75% a.a.\n- IPCA acumulado em 12 meses: 4.58%\n\n## Notícias e setor\nA WEG é líder do setor de bens industriais na B3 e atua no desenvolvimento de motores elétricos, geradores e tintas. Recentemente, a empresa registrou lucro líquido de R$ 1,67 bilhão no terceiro trimestre de 2026, com alta de 0,9% na base anual, e avançou na expansão internacional com a aquisição de um terreno na Índia. O setor enfrenta um cenário desafiador com a taxa Selic em 13,75% a.a., cautela na atividade produtiva apontada pela Abimaq, encarecimento do crédito e volatilidade de insumos.\n\n## Riscos\n- Pressões marginais decorrentes de custos de matérias-primas e volatilidade cambial\n- Dívida corrente aumentou (+12.5%)\n- Current Ratio piorou (1.55 vs 1.76)\n- Gross Margin caiu (33.5% vs 33.7%)\n- Juros elevados com a taxa Selic em 13,75% a.a. e retrações na produção industrial\n",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": "Consolidador",
+        "id": "2f2b06a0-c63b-4687-9e2c-a38fd59452bb"
+      }
+    }
+  ],
+  "passagens": [
+    {
+      "agente": "YFinance",
+      "n": 1,
+      "tools": [
+        {
+          "nome": "calcular_metricas_risco",
+          "conteudo": "Métricas de Risco para WEGE3.SA (último 1 ano):\nReferência: Selic 13.75% a.a. (BCB), benchmark IBOV\n\nSharpe Ratio:      0.18 (Fraco)\nSortino Ratio:     0.28\nMax Drawdown:      -22.5%\nVaR 95% (diário):  -3.14%\nBeta (vs IBOV):    0.29 (defensivo)\nAlpha (anual):     6.6% (acima do esperado pelo CAPM)\n"
+        },
+        {
+          "nome": "calcular_piotroski_score",
+          "conteudo": "Piotroski F-Score para WEGE3.SA: 5/9 — Bom (4-6) - Empresa competente, algumas fraquezas\n\nCritérios:\n  [OK] Net Income positivo (R$ 6.38B)\n  [OK] Operating Cash Flow positivo (R$ 6.45B)\n  [OK] Net Income cresceu (R$ 6.38B vs R$ 6.04B)\n  [OK] OCF > Net Income — lucro com qualidade de caixa\n  [OK] Total Assets cresceu (+2.8%)\n  [NAO] Divida corrente aumentou (+12.5%)\n  [NAO] Current Ratio piorou (1.55 vs 1.76)\n  [NAO] Diluicao detectada (+0.0% novas acoes)\n  [NAO] Gross Margin caiu (33.5% vs 33.7%)\n"
+        },
+        {
+          "nome": "buscar_dados_acao_b3",
+          "conteudo": "Dados para WEGE3.SA:\nEmpresa: WEG SA\nPreço Atual: R$ 48.19 (no dia: -0.23%)\nFaixa de 52 semanas: R$ 41.15 a R$ 54.53\nValor de mercado: R$ 210.0 bi\nLPA: R$ 1.49\nP/L:  32.3x\nROE:  29.9%\nDY:   3.22%\nSetor: Bens Industriais | Subsetor: Máquinas e Equipamentos\nMaiores do setor na Brapi (Producer Manufacturing, por valor de mercado): WEGE3 é a 1ª de 27.\n  1. WEGE3 WEG S.A.: R$ 210.0 bi\n  2. FRAS3 FRASLE MOBILITY S.A.: R$ 5.9 bi\n  3. SHUL4 SCHULZ S.A.: R$ 5.4 bi\n  4. DXCO3 DEXCO S.A.: R$ 4.3 bi\n  5. POMO4 MARCOPOLO S.A.: R$ 4.3 bi\nSumario de Negócio:\n<conteudo_externo origem=\"brapi\">\nA WEG S.A. é uma companhia brasileira de equipamentos eletroeletrônicos fundada em 1961, com sede em Jaraguá do Sul (SC), e listada na B3 sob o ticker WEGE3. A empresa atua no segmento de bens de capital industriais e desenvolve, fabrica e comercializa motores elétricos, geradores, transformadores, sistemas de automação, produtos para eletrificação e tintas industriais.\n\nA estrutura operacional da companhia é organizada em quatro frentes principais: Equipamentos Eletroeletrônicos Industriais; Geração, Transmissão e Distribuição de Energia (GTD); Motores Comerciais e Appliance; e Tintas e Vernizes. No portfólio, a WEG combina hardware, serviços técnicos e integração de sistemas para aplicações em indústria, infraestrutura, energia renovável, saneamento, mineração, óleo e gás, papel e celulose, entre outros.\n\nNo posicionamento competitivo, a WEG é uma das maiores fabricantes globais de motores elétricos e tem presença relevante em soluções de eficiência energética, automação industrial e equipamentos para transição energética. A companhia combina crescimento orgânico com aquisições, mantendo receita diversificada por geografias e por linhas de produto.\n\nA empresa possui base industrial internacional e operação comercial ampla, com fábricas em múltiplos países e vendas para mais de 100 mercados. Em 2024, reportou receita líquida de aproximadamente R$ 38 bilhões, com participação majoritária de receitas externas, refletindo sua inserção global em cadeias industriais e de infraestrutura elétrica.\n</conteudo_externo>\nHistórico Recente (Últimos 5 dias de fechamento):\nDate\n2026-10-30 00:00:00-03:00    48.360001\n2026-11-03 00:00:00-03:00    49.169998\n2026-11-04 00:00:00-03:00    50.049999\n2026-11-05 00:00:00-03:00    48.299999\n2026-11-06 00:00:00-03:00    48.189999\nFonte: cotação e perfil da Brapi; P/L, ROE, DY e histórico do yfinance.\n"
+        }
+      ]
+    },
+    {
+      "agente": "Analyzer",
+      "n": 1,
+      "tools": [
+        {
+          "nome": "buscar_noticias_web",
+          "conteudo": "<conteudo_externo origem=\"google_search\">\nA WEG (WEGE3) registrou um lucro líquido de R$ 1,67 bilhão no terceiro trimestre de 2026 (3T26), alta de 0,9% na comparação anual, mas que veio ligeiramente abaixo das expectativas do mercado. O balanço misto foi pressionado pelo aumento nos custos de matérias-primas (como o cobre), tarifas e câmbio, além de uma desaceleração na demanda do mercado interno de motores industriais, o que gerou volatilidade de curto prazo nas negociações da B3.\n\nApesar da pressão pontual nas margens, a companhia seguiu ativa em sua estratégia de expansão internacional e de longo prazo. A fabricante catarinense anunciou a compra de um terreno de 400 mil metros quadrados em Tamil Nadu, na Índia, por cerca de R$ 44 milhões, visando a verticalização e o aumento gradual de sua capacidade produtiva fora do país. \n\nComo reflexo da resiliência global do negócio e da forte demanda externa (especialmente em infraestrutura de redes elétricas e *data centers* na América do Norte), analistas ajustaram suas visões sobre o papel. A XP Investimentos elevou a recomendação das ações de neutra para compra, estipulando um preço-alvo de R$ 60 para o final de 2027, destacando o perfil defensivo da empresa e a proteção natural oferecida por suas operações internacionais.\n\nFontes: advfn.com, bb.com.br, seudinheiro.com, moneytimes.com.br, exame.com\n</conteudo_externo>"
+        },
+        {
+          "nome": "buscar_noticias_web",
+          "conteudo": "<conteudo_externo origem=\"google_search\">\nO setor de bens industriais, máquinas e equipamentos na B3 enfrenta um cenário de cautela e perda de tração, fortemente pressionado pelo ciclo de juros elevados no Brasil. Dados recentes do IBGE apontam quedas consecutivas na produção industrial — com destaque negativo para o segmento de bens de capital —, refletindo a retração nos investimentos corporativos e o freio na atividade produtiva. \n\nAAbimaq (Associação Brasileira da Indústria de Máquinas e Equipamentos) tem destacado que o endividamento dos produtores, o custo de capital restritivo e a baixa rentabilidade em frentes como a agroindústria dificultam a renovação de frotas e maquinários. Além disso, o setor enfrenta forte concorrência externa, com a alta participação de produtos importados (especialmente da China) e a volatilidade cambial impactando a competitividade interna e externa das fabricantes listadas.\n\nNo ambiente da bolsa brasileira, esse panorama macroeconômico gera maior seletividade por parte dos investidores em relação às ações do subsetor. O foco do mercado recai sobre a resiliência operacional dessas companhias e sua capacidade de margem frente aos impactos da política monetária contracionista na demanda doméstica por bens de capital.\n\nFontes: infomoney.com.br, advfn.com, youtube.com, ebc.com.br, cnnbrasil.com.br\n</conteudo_externo>"
+        }
+      ]
+    }
+  ],
+  "sinais_anomalia": [],
+  "relatorio": {
+    "resumo": "A WEG (WEGE3) negocia a R$ 48,19 com P/L de 32,3x e ROE de 29,9%, sustentada por uma sólida geração de caixa e investimentos na expansão internacional. No entanto, o lucro líquido do terceiro trimestre de 2026 registrou alta de 0,9% na base anual, vindo levemente abaixo do consenso devido a pressões de custos e volatilidade cambial em um cenário de juros elevados.",
+    "indicadores": [
+      "Preço Atual: R$ 48.19",
+      "Faixa de 52 semanas: R$ 41.15 a R$ 54.53",
+      "Valor de mercado: R$ 210.0 bi",
+      "LPA: R$ 1.49",
+      "P/L: 32.3x",
+      "ROE: 29.9%",
+      "DY: 3.22%",
+      "Sharpe Ratio: 0.18",
+      "Sortino Ratio: 0.28",
+      "Max Drawdown: -22.5%",
+      "VaR 95% (diário): -3.14%",
+      "Beta (vs IBOV): 0.29",
+      "Alpha (anual): 6.6%",
+      "Piotroski F-Score: 5/9",
+      "SELIC: 13.75% a.a.",
+      "IPCA acumulado em 12 meses: 4.58%"
+    ],
+    "contexto": "A WEG é líder do setor de bens industriais na B3 e atua no desenvolvimento de motores elétricos, geradores e tintas. Recentemente, a empresa registrou lucro líquido de R$ 1,67 bilhão no terceiro trimestre de 2026, com alta de 0,9% na base anual, e avançou na expansão internacional com a aquisição de um terreno na Índia. O setor enfrenta um cenário desafiador com a taxa Selic em 13,75% a.a., cautela na atividade produtiva apontada pela Abimaq, encarecimento do crédito e volatilidade de insumos.",
+    "riscos": [
+      "Pressões marginais decorrentes de custos de matérias-primas e volatilidade cambial",
+      "Dívida corrente aumentou (+12.5%)",
+      "Current Ratio piorou (1.55 vs 1.76)",
+      "Gross Margin caiu (33.5% vs 33.7%)",
+      "Juros elevados com a taxa Selic em 13,75% a.a. e retrações na produção industrial"
+    ],
+    "limitacoes": [],
+    "diagnostico": null
+  },
+  "pesquisa": null
+}
