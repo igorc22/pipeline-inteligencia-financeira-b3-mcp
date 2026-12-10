@@ -1,0 +1,40 @@
+# Servidor A2A em http://localhost:10002 (porta 10001 dentro do container). Cada análise gasta créditos
+# no gateway LiteLLM, que cobra a chave.
+#   make docker-a2a      -> docker compose up --build -d
+#   make docker-a2a-logs -> docker compose logs -f a2a
+services:
+  a2a:
+    build:
+      context: .
+      target: runtime
+    image: pipeline-b3-mcp
+    # Só no localhost: o servidor não tem login. Quem chega até ele pela rede é o gateway.
+    ports:
+      - "127.0.0.1:10002:10001"
+    # Lido na hora de subir: o .env nunca entra na imagem
+    env_file:
+      - .env
+    environment:
+      # O container fala com o gateway pelo nome dele na agentes-net (o .env local aponta para localhost)
+      LITELLM_BASE_URL: http://litellm:4000
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:10001/.well-known/agent-card.json', timeout=4)"
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    # Rede do ecossistema: é por ela que o gateway LiteLLM chega aqui, em http://pipeline-b3-mcp:10001
+    networks:
+      agentes-net:
+        aliases:
+          - pipeline-b3-mcp
+    restart: unless-stopped
+
+# Criada uma vez, fora dos composes, porque vários projetos entram nela: docker network create agentes-net
+networks:
+  agentes-net:
+    external: true
