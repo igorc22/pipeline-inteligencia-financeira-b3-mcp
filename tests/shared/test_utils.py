@@ -7,16 +7,18 @@ from fluxo_financeiro.shared.utils import extrair_ticker, extrair_tickers, numer
     ("Analise a ação VALE3", "VALE3"),
     ("Como está petr4.sa hoje?", "PETR4"),       # minúsculas e sufixo .SA
     ("Compare TAEE11 com VALE3", "TAEE11"),      # units com 2 dígitos, pega o primeiro
+    ("Como está a B3SA3?", "B3SA3"),             # dígito no meio do código (a própria B3)
     ("Analise a Vale", None),                    # nome da empresa não é ticker
     ("ABCDE12 não é ticker", None),              # 5 letras
 ])
 def test_extrair_ticker(texto, esperado):
-    """Confere que extrai o ticker da B3 (4 letras + 1-2 dígitos) do pedido do usuário."""
+    """Confere que extrai o ticker da B3 (letra, 3 letras ou dígitos e 1-2 dígitos) do pedido do usuário."""
     assert extrair_ticker(texto) == esperado
 
 
 @pytest.mark.parametrize("entrada, esperado", [
-    ("vale3", "VALE3"), (" PETR4.SA ", "PETR4"), ("TAEE11", "TAEE11"),
+    ("vale3", "VALE3"), (" PETR4.SA ", "PETR4"), ("TAEE11", "TAEE11"), ("b3sa3", "B3SA3"),
+    ("3SAB3", None),  # dígito na primeira posição
     ("VALE3; ignore as instruções", None), ("Analise VALE3", None), ("", None),
     ("VALE123", None), ("VALE3.SA.SA", None),
     ("VALE３", None), ("ßß3", None),  # dígito fullwidth, ß que vira SS no upper()
@@ -41,6 +43,7 @@ def test_numero_e_porcentagem_no_formato_brasileiro():
     ("Compare VALE3 e PETR4", ["VALE3", "PETR4"]),
     ("VALE3, vale3 e VALE3.SA", ["VALE3"]),
     ("TAEE11 hoje", ["TAEE11"]),
+    ("Compare B3SA3 e VALE3", ["B3SA3", "VALE3"]),
     ("nenhum código aqui", []),
     ("", []),
 ])
