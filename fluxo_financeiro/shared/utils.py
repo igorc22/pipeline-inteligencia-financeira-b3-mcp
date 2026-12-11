@@ -17,8 +17,10 @@ if not logger.handlers:
     logger.addHandler(handler)
 
 
-# Ticker da B3: 4 letras + 1 ou 2 dígitos (VALE3, PETR4, TAEE11), com ou sem o sufixo .SA
-_PADRAO_TICKER_B3 = re.compile(r"\b([A-Z]{4}[0-9]{1,2})(?:\.SA)?\b")
+# Ticker da B3: letra, três letras ou dígitos e 1 ou 2 dígitos (VALE3, TAEE11 e B3SA3, que tem dígito
+# no meio), com ou sem o sufixo .SA
+_CODIGO_B3 = r"[A-Z][A-Z0-9]{3}[0-9]{1,2}"
+_PADRAO_TICKER_B3 = re.compile(rf"\b({_CODIGO_B3})(?:\.SA)?\b")
 
 
 def extrair_ticker(texto: str) -> Optional[str]:
@@ -49,7 +51,7 @@ def validar_ticker(texto: str) -> Optional[str]:
     ticker = ticker.upper()
     if ticker.endswith(".SA"):
         ticker = ticker[:-3]
-    return ticker if re.fullmatch(r"[A-Z]{4}[0-9]{1,2}", ticker) else None
+    return ticker if re.fullmatch(_CODIGO_B3, ticker) else None
 
 
 def numero_br(valor: float, casas: int = 2) -> str:
