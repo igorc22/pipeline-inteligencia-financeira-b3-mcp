@@ -44,12 +44,9 @@ Quando uma fonte opcional falha, a análise segue e o aviso vai para a seção d
 
 ## Registro no gateway
 
-O agente só funciona pelo gateway com quatro itens configurados nele. Este projeto não altera o repositório do gateway, e no ambiente de desenvolvimento os quatro já existem.
+O agente só funciona pelo gateway com quatro itens configurados nele: a chave virtual deste projeto, o servidor MCP B3 com o alias `b3_finance` (que gera o prefixo `b3_finance-` nos nomes das tools), o agente A2A `pipeline-b3-mcp` apontando para `http://pipeline-b3-mcp:10001` e esse apelido em `user_url_allowed_hosts`. Este projeto não altera o repositório do gateway.
 
-1. Uma chave virtual para este agente, criada na UI do LiteLLM (`/ui`, aba Virtual Keys) ou por `POST /key/generate`, com acesso aos aliases `gemini-flash` e `gemini-pro` e às tools do MCP B3. O valor vai em `LITELLM_API_KEY`.
-2. O servidor MCP B3 cadastrado com o alias `b3_finance`, que gera o prefixo `b3_finance-` nos nomes das tools. O servidor precisa ser a versão com `get_company_profile` e `search_web`, da branch `feat/perfil-e-busca` do repositório do MCP, e as duas tools têm de constar em `allowed_tools`.
-3. O agente A2A cadastrado na aba Agents com o nome `pipeline-b3-mcp`, apontando para `http://pipeline-b3-mcp:10001`. Esse é o apelido do serviço `a2a` na rede `agentes-net`, definido no `docker-compose.yml` deste projeto. O nome `pipeline-b3` já pertence ao agente do pipeline original.
-4. O apelido `pipeline-b3-mcp` em `user_url_allowed_hosts`, no `config.yaml` do gateway, ao lado de `pipeline-b3`. Sem essa linha, o gateway recusa a URL de rede interna.
+Os quatro saem do bootstrap do gateway, descrito na seção "Subir do zero" do README do `litellm`: o servidor e o agente ficam no `servidores.yaml` de lá, o apelido no `config.yaml`, e a chave é criada pelo script `bootstrap/bootstrap.py` com o valor que estiver em `LITELLM_API_KEY` no `.env` deste projeto. Por isso, preencha essa variável com um valor `sk-` de sua escolha antes de rodar o bootstrap. A chave sai com os aliases `gemini-flash` e `gemini-pro`, todas as tools do `b3_finance` e um limite de US$ 5,00.
 
 O agente recebe chamadas em `http://localhost:4000/a2a/pipeline-b3-mcp`, com a chave virtual de quem chama. Um `Analise VALE3` por esse caminho terminou em `TASK_STATE_COMPLETED` em 27,7 s e em 32,4 s, e um ticker inexistente (`ZZZZ9`) voltou como `TASK_STATE_REJECTED`.
 
