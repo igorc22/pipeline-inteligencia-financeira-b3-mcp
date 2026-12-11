@@ -4,7 +4,7 @@ Agente A2A que analisa uma ação da B3 a partir do código do ticker, como VALE
 
 Este repositório é um clone do pipeline original, copiado da branch `main`. O grafo, os agentes, o Supervisor e o servidor A2A são os mesmos. Mudaram duas coisas: a origem dos dados, que agora é só o MCP B3, e a origem do modelo, que é o gateway LiteLLM pelo alias. Nenhum módulo daqui chama Brapi, yfinance, Tavily, NewsAPI, Gemini ou Banco Central diretamente.
 
-Estado em 19/11/2026: o código e os 436 testes unitários estão prontos, e o caminho completo foi conferido contra o gateway e o MCP reais. O `make prova-gateway` passa nos três itens. O `make e2e TICKER=VALE3` percorre o grafo em 65 s e aciona o Investigator pelo guard `queda_lucro`; o `make e2e-anomalia` (VALE3) leva 48 s, e o `make e2e-estavel` (WEGE3, sem Investigator) leva 62 s. Uma análise da VALE3 pedida por `/a2a/pipeline-b3-mcp` também terminou. Ainda faltam as fixtures dos evals e o alias `gemini-pro` na chave virtual.
+Estado em 19/11/2026: o código está pronto, e o caminho completo foi conferido contra o gateway e o MCP reais. O `make prova-gateway` passa nos três itens. O `make e2e TICKER=VALE3` percorre o grafo em 65 s e aciona o Investigator pelo guard `queda_lucro`; o `make e2e-anomalia` (VALE3) leva 48 s, e o `make e2e-estavel` (WEGE3, sem Investigator) leva 62 s. Uma análise da VALE3 pedida por `/a2a/pipeline-b3-mcp` também terminou. Ainda faltam as fixtures dos evals. Na última contagem, a suíte unitária tem 440 testes, mais 7 evals, e a chave virtual que o bootstrap do `litellm` cria já tem o alias `gemini-pro`.
 
 ![Arquitetura do clone: o chamador A2A entra pelo gateway LiteLLM, o servidor A2A roda o grafo (Coordenador, YFinance, Analyzer, Investigator e Consolidador), e modelo e MCP B3 saem só pelo gateway](docs/img/arquitetura.png)
 
@@ -107,7 +107,7 @@ A resposta é uma tarefa. Uma análise que termina traz `TASK_STATE_COMPLETED` e
 
 ## Testes e evals
 
-`make test` roda a suíte unitária com tudo mockado. A rede fica bloqueada pelo `pytest-socket`, então um mock esquecido reprova o teste em vez de chamar um serviço pago. São 436 testes (mais 7 de evals, fora da suíte padrão), e a execução leva cerca de 25 segundos.
+`make test` roda a suíte unitária com tudo mockado. A rede fica bloqueada pelo `pytest-socket`, então um mock esquecido reprova o teste em vez de chamar um serviço pago. São 440 testes (mais 7 de evals, fora da suíte padrão), e a execução leva cerca de 25 segundos.
 
 O e2e (`make e2e`, `make e2e-anomalia`, `make e2e-estavel`) roda o grafo de verdade e falha se o caminho sair do esperado. Os evals (`make eval`, `make eval-vale3`, `make eval-wege3`, `make eval-todos`) medem o texto dos agentes com um LLM-juiz e custam dinheiro. As fixtures em `tests/evals/fixtures/` são do pipeline original, com dados que vinham da Brapi e do yfinance. Elas não servem para medir o clone: `make eval-fixtures` as regera a partir do MCP quando a conferência estiver feita.
 
@@ -174,8 +174,7 @@ Conferi isso no gateway LiteLLM 1.109.1. Ele devolve `x-litellm-response-cost` e
 ## Limitações
 
 - No WEGE3 o Analyzer rodou duas vezes (4 passagens do Supervisor), porque o LLM o escolheu de novo na Etapa 3. O e2e aceita, mas vale conferir se é intencional.
-- Depende de duas tools novas do MCP B3, `get_company_profile` e `search_web`, da branch `feat/perfil-e-busca` do repositório do MCP. Sem elas, a conferência do ticker recusa sem sugerir um código parecido, o perfil some com um aviso e as perguntas do Investigator ficam sem achado.
-- A chave virtual atual lista só o alias `gemini-flash`. Os evals usam `gemini-pro` como juiz, então a chave precisa dele antes de `make eval`.
+- Depende de `get_company_profile` e `search_web` do MCP B3, que estão na `main` do servidor desde o merge `68bf314`. Sem elas, a conferência do ticker recusa sem sugerir um código parecido, o perfil some com um aviso e as perguntas do Investigator ficam sem achado.
 - As fixtures dos evals e os números de custo e de tempo são do pipeline original e serão refeitos.
 - O cliente MCP abre uma sessão nova a cada tool. Como o `call_tool` do SDK (mcp 1.30.0) chama `list_tools` quando o nome da tool não está no cache de schemas da sessão, cada chamada gera também uma linha `list_tools` na aba Logs do gateway. Numa análise da VALE3 foram 14 chamadas de tool e 14 `list_tools`. Reaproveitar a sessão por análise cortaria isso, e fica como ponto de ajuste.
 - A tool do MCP custa zero no gateway enquanto não houver preço configurado para ela, então o custo da sessão cobre só as chamadas de LLM. Cada `search_web` passa pelo gateway e aparece na aba Logs como chamada de tool, também a custo zero. O que o servidor MCP paga ao provedor da busca não passa pelo gateway e não entra na conta.
